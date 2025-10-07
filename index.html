@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Моя любимая 💖</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Raleway:wght@400;600&display=swap');
+
+    body {
+      font-family: 'Raleway', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fdf2f8;
+      color: #333;
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+    header {
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      color: white;
+      text-align: center;
+      padding: 80px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    header h1 {
+      font-family: 'Dancing Script', cursive;
+      font-size: 4em;
+      margin: 0;
+    }
+    nav {
+      background: #ff6f91;
+      text-align: center;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffe6f0;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: 40px auto;
+      text-align: center;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      position: relative;
+      z-index: 1;
+    }
+    h2 {
+      color: #e91e63;
+      margin-bottom: 20px;
+      font-size: 2em;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .gallery img {
+      width: 250px;
+      margin: 10px;
+      border-radius: 15px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    .facts li {
+      background: #ffe6f0;
+      margin: 10px auto;
+      padding: 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      max-width: 500px;
+      list-style: none;
+    }
+    button {
+      background: #e91e63;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: background 0.3s;
+    }
+    button:hover {
+      background: #c2185b;
+    }
+    #secret {
+      display: none;
+      font-weight: bold;
+      color: #e91e63;
+      margin-top: 15px;
+      font-size: 1.2em;
+    }
+    footer {
+      background: #ff6f91;
+      text-align: center;
+      padding: 20px;
+      color: white;
+      margin-top: 40px;
+    }
+
+    
+/* Фоновые падающие сердечки */
+.heart {
+  position: fixed;
+  top: -10px;
+  font-size: 40px; /* увеличили базовый размер */
+  color: rgba(255,105,180,0.8);
+  animation: fall linear forwards;
+  z-index: 0;
+  pointer-events: none;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Анимация для интерактивных сердечек */
+@keyframes float {
+  from { transform: translateY(0) scale(1); opacity:1; }
+  to { transform: translateY(-120vh) scale(1.5); opacity:0; }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Моя любимая 💕</h1>
+    <p>Этот сайт посвящён самой прекрасной девушке на свете</p>
+  </header>
+
+  <nav>
+    <a href="#about">О ней</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#story">История</a>
+    <a href="#wishlist">Виш-лист</a>
+    <a href="#skills">В чём она хороша</a>
+    <a href="#music">Песня</a>
+    <a href="#fun">Игрушка</a>
+    <a href="#surprise">Сюрприз</a>
+  </nav>
+
+  <section id="about">
+    <h2>О ней</h2>
+    <p>Она добрая, умная и невероятно красивая. Любит высыпаться, прогулки и уютные вечера.</p>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Галерея</h2>
+    <img src="images/photo1.jpg" alt="Фото 1">
+    <img src="images/photo2.jpg" alt="Фото 2">
+    <img src="images/photo3.jpg" alt="Фото 3">
+  </section>
+
+  <section id="story">
+    <h2>Наша история</h2>
+    <p>Мы встретились случайно. Каждый момент рядом с ней — особенный.</p>
+  </section>
+
+  <section id="wishlist">
+    <h2>Виш-лист</h2>
+    <ul class="facts">
+      <li>Carolina Herra</li>
+      <li>Baum Marten - Dark Browne - Шуба</li>
+      <li>Чехол</li>
+      <li>Диплом</li>
+      <li>101 Роза</li>
+      <li>Билет на концерт T-Fest</li>
+      <li>Porshe 911</li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>В чём она хороша</h2>
+    <ul class="facts">
+      <li>Она превращает одежду в искусство</li>
+      <li>Она умеет быть рядом, когда её подругам это нужно</li>
+      <li>Она всегда замечает детали, которые ускользают от других 👀</li>
+      <li>Любить голубоглазного брюнета</li>
+    </ul>
+  </section>
+
+  <section id="music">
+    <h2>Скриптонит?</h2>
+    <audio controls>
+      <source src="music/song.mp3" type="audio/mpeg">
+      Ваш браузер не поддерживает аудио.
+    </audio>
+  </section>
+
+  <!-- Интерактивная игрушка -->
+  <section id="fun">
+    <h2>Интерактивная игрушка</h2>
+    <button id="heartBtn">💖 Нажми меня</button>
+  </section>
+
+  <section id="surprise">
+    <h2>Сюрприз</h2>
+    <button onclick="document.getElementById('secret').style.display='block'">
+      Нажми меня 💖
+    </button>
+    <p id="secret">Ты — моё счастье навсегда!</p>
+  </section>
+
+  <footer>
+    <p>Сделано с любовью ❤️</p>
+  </footer>
+
+ <script>
+  // Фоновые падающие сердечки
+  function createFallingHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerText = "❤";
+
+    // случайная позиция
+    heart.style.left = Math.random() * 100 + "vw";
+
+    // случайный размер
+    heart.style.fontSize = (30 + Math.random() * 40) + "px";
+
+    // случайный цвет
+    const colors = ["#ff1493", "#ff69b4", "#ff4500", "#ff0000"];
+    heart.style.color = colors[Math.floor(Math.random() * colors.length)];
+
+    // случайная скорость
+    heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 8000);
+  }
+  setInterval(createFallingHeart, 400);
+  // Интерактивная игрушка
+  document.getElementById("heartBtn").addEventListener("click", () => {
+    const heart = document.createElement("div");
+    heart.innerText = "💖";
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.top = "100vh";
+    heart.style.fontSize = "24px";
+    heart.style.animation = "float 5s linear forwards";
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+  });
+</script>
